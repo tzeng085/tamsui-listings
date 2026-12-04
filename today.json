@@ -1,422 +1,481 @@
 {
- "date": "2026-12-03",
- "updatedAt": "2026-12-03",
- "count": 4345,
- "addedCount": 33,
- "priceDropCount": 9,
- "priceRaiseCount": 1,
- "removedCount": 9,
+ "date": "2026-12-04",
+ "updatedAt": "2026-12-04",
+ "count": 4364,
+ "addedCount": 31,
+ "priceDropCount": 13,
+ "priceRaiseCount": 4,
+ "removedCount": 12,
  "added": [
   {
-   "id": 7624991,
-   "name": "北新路 · 公寓 · 1房",
-   "building": "",
-   "price": 268,
+   "id": 7626415,
+   "name": "南加州 · 電梯大樓 · 1房",
+   "building": "南加州",
+   "price": 988,
    "rooms": 1,
-   "area": 6.95,
-   "url": "https://buy.yungching.com.tw/house/7624991"
+   "area": 16.32,
+   "url": "https://buy.yungching.com.tw/house/7626415"
   },
   {
-   "id": 7624913,
-   "name": "水碓 · 華廈 · 2房",
+   "id": 7626297,
+   "name": "宏普樂高/宏普有逸天 · 電梯大樓",
+   "building": "宏普樂高/宏普有逸天",
+   "price": 1298,
+   "rooms": null,
+   "area": 27.81,
+   "url": "https://buy.yungching.com.tw/house/7626297"
+  },
+  {
+   "id": 7626234,
+   "name": "崁頂五路 · 電梯大樓 · 2房",
    "building": "",
-   "price": 450,
-   "rooms": 2,
-   "area": 39.29,
-   "url": "https://buy.yungching.com.tw/house/7624913"
-  },
-  {
-   "id": 7624624,
-   "name": "英專路 · 電梯大樓 · 1房",
-   "building": "",
-   "price": 698,
-   "rooms": 1,
-   "area": 11.97,
-   "url": "https://buy.yungching.com.tw/house/7624624"
-  },
-  {
-   "id": 7624582,
-   "name": "佳瑞心公園 · 電梯大樓 · 2房",
-   "building": "佳瑞心公園",
-   "price": 1120,
+   "price": 996,
    "rooms": 2,
    "area": 33.24,
-   "url": "https://buy.yungching.com.tw/house/7624582"
+   "url": "https://buy.yungching.com.tw/house/7626234"
   },
   {
-   "id": 7624561,
-   "name": "佳瑞心公園 · 電梯大樓 · 2房",
-   "building": "佳瑞心公園",
-   "price": 1120,
-   "rooms": 2,
-   "area": 33.24,
-   "url": "https://buy.yungching.com.tw/house/7624561"
+   "id": 7626128,
+   "name": "宏國青山 · 電梯大樓 · 1房",
+   "building": "宏國青山",
+   "price": 498,
+   "rooms": 1,
+   "area": 17.82,
+   "url": "https://buy.yungching.com.tw/house/7626128"
   },
   {
-   "id": 7624540,
-   "name": "綠富綠 · 電梯大樓 · 3房",
-   "building": "綠富綠",
-   "price": 1980,
+   "id": 7626120,
+   "name": "名軒海樂地 · 電梯大樓 · 3房",
+   "building": "名軒海樂地",
+   "price": 1850,
    "rooms": 3,
-   "area": 64.16,
-   "url": "https://buy.yungching.com.tw/house/7624540"
+   "area": 53.02,
+   "url": "https://buy.yungching.com.tw/house/7626120"
   },
   {
-   "id": 7624481,
+   "id": 7626006,
+   "name": "紅樹林路 · 住宅大樓 · 4房",
+   "building": "",
+   "price": 2388,
+   "rooms": 4,
+   "area": 64.96,
+   "url": "https://buy.yungching.com.tw/house/7626006"
+  },
+  {
+   "id": 7625963,
+   "name": "豪斯登堡 · 電梯大樓 · 4房",
+   "building": "豪斯登堡",
+   "price": 2480,
+   "rooms": 4,
+   "area": 64.14,
+   "url": "https://buy.yungching.com.tw/house/7625963"
+  },
+  {
+   "id": 7625907,
+   "name": "群祥泰 · 電梯大樓 · 3房",
+   "building": "群祥泰",
+   "price": 1498,
+   "rooms": 3,
+   "area": 37.79,
+   "url": "https://buy.yungching.com.tw/house/7625907"
+  },
+  {
+   "id": 7625742,
+   "name": "勝華V8 · 電梯大樓 · 2房",
+   "building": "勝華V8",
+   "price": 1380,
+   "rooms": 2,
+   "area": 36.5,
+   "url": "https://buy.yungching.com.tw/house/7625742"
+  },
+  {
+   "id": 7625671,
+   "name": "坪頂路 · 電梯大樓 · 3房",
+   "building": "",
+   "price": 868,
+   "rooms": 3,
+   "area": 51.6,
+   "url": "https://buy.yungching.com.tw/house/7625671"
+  },
+  {
+   "id": 7625617,
+   "name": "坪頂段 · 土地",
+   "building": "",
+   "price": 2750,
+   "rooms": null,
+   "area": null,
+   "url": "https://buy.yungching.com.tw/house/7625617"
+  },
+  {
+   "id": 7625605,
+   "name": "頂圭柔山段番子厝小段 · 土地",
+   "building": "",
+   "price": 1198,
+   "rooms": null,
+   "area": null,
+   "url": "https://buy.yungching.com.tw/house/7625605"
+  },
+  {
+   "id": 7625568,
+   "name": "新市三路二段 · 電梯大樓 · 2房",
+   "building": "",
+   "price": 950,
+   "rooms": 2,
+   "area": 37.11,
+   "url": "https://buy.yungching.com.tw/house/7625568"
+  },
+  {
+   "id": 7625503,
+   "name": "坪頂段 · 土地",
+   "building": "",
+   "price": 2750,
+   "rooms": null,
+   "area": null,
+   "url": "https://buy.yungching.com.tw/house/7625503"
+  },
+  {
+   "id": 7625499,
+   "name": "新市二丁目 · 電梯大樓 · 3房",
+   "building": "新市二丁目",
+   "price": 1490,
+   "rooms": 3,
+   "area": 40.56,
+   "url": "https://buy.yungching.com.tw/house/7625499"
+  },
+  {
+   "id": 7625447,
    "name": "台北灣銀河 · 電梯大樓 · 3房",
    "building": "台北灣銀河",
    "price": 1680,
    "rooms": 3,
    "area": 44.06,
-   "url": "https://buy.yungching.com.tw/house/7624481"
+   "url": "https://buy.yungching.com.tw/house/7625447"
   },
   {
-   "id": 7624427,
-   "name": "公司田段 · 土地",
+   "id": 7625416,
+   "name": "頂圭柔山段番子厝小段 · 土地",
    "building": "",
-   "price": 14800,
+   "price": 3658,
    "rooms": null,
    "area": null,
-   "url": "https://buy.yungching.com.tw/house/7624427"
+   "url": "https://buy.yungching.com.tw/house/7625416"
   },
   {
-   "id": 7624380,
-   "name": "公司田段 · 土地",
+   "id": 7625307,
+   "name": "新市三路一段 · 電梯大樓 · 3房",
    "building": "",
-   "price": 22718,
-   "rooms": null,
-   "area": null,
-   "url": "https://buy.yungching.com.tw/house/7624380"
-  },
-  {
-   "id": 7624315,
-   "name": "佳瑞心公園 · 電梯大樓 · 2房",
-   "building": "佳瑞心公園",
-   "price": 1120,
-   "rooms": 2,
-   "area": 33.24,
-   "url": "https://buy.yungching.com.tw/house/7624315"
-  },
-  {
-   "id": 7624310,
-   "name": "海洋都心NO.2 · 電梯大樓 · 3房",
-   "building": "海洋都心NO.2",
-   "price": 1298,
+   "price": 1398,
    "rooms": 3,
-   "area": 48.76,
-   "url": "https://buy.yungching.com.tw/house/7624310"
+   "area": 44.05,
+   "url": "https://buy.yungching.com.tw/house/7625307"
   },
   {
-   "id": 7624268,
-   "name": "佳瑞心公園 · 電梯大樓 · 2房",
-   "building": "佳瑞心公園",
-   "price": 1120,
-   "rooms": 2,
-   "area": 33.24,
-   "url": "https://buy.yungching.com.tw/house/7624268"
-  },
-  {
-   "id": 7624077,
-   "name": "W丰上 · 電梯大樓 · 2房",
-   "building": "W丰上",
-   "price": 1568,
-   "rooms": 2,
-   "area": 42.5,
-   "url": "https://buy.yungching.com.tw/house/7624077"
-  },
-  {
-   "id": 7623968,
-   "name": "名軒海樂地 · 電梯大樓",
-   "building": "名軒海樂地",
+   "id": 7625261,
+   "name": "濱海路一段 · 電梯大樓 · 2房",
+   "building": "",
    "price": 1288,
-   "rooms": null,
-   "area": 31.66,
-   "url": "https://buy.yungching.com.tw/house/7623968"
-  },
-  {
-   "id": 7623955,
-   "name": "沁玥 · 電梯大樓 · 2房",
-   "building": "沁玥",
-   "price": 1488,
    "rooms": 2,
-   "area": 24.89,
-   "url": "https://buy.yungching.com.tw/house/7623955"
+   "area": 30.57,
+   "url": "https://buy.yungching.com.tw/house/7625261"
   },
   {
-   "id": 7623838,
-   "name": "淡大金雞母NO2-A · 華廈 · 2房",
-   "building": "淡大金雞母NO2-A",
-   "price": 588,
-   "rooms": 2,
-   "area": 18.81,
-   "url": "https://buy.yungching.com.tw/house/7623838"
-  },
-  {
-   "id": 7623810,
-   "name": "淡大金雞母NO2-A · 華廈 · 3房",
-   "building": "淡大金雞母NO2-A",
-   "price": 788,
-   "rooms": 3,
-   "area": 26.73,
-   "url": "https://buy.yungching.com.tw/house/7623810"
-  },
-  {
-   "id": 7623773,
-   "name": "淡大金雞母NO2-A · 華廈 · 2房",
-   "building": "淡大金雞母NO2-A",
-   "price": 588,
-   "rooms": 2,
-   "area": 19,
-   "url": "https://buy.yungching.com.tw/house/7623773"
-  },
-  {
-   "id": 7623750,
-   "name": "新民街 · 公寓 · 3房",
+   "id": 7625240,
+   "name": "中山北路一段 · 公寓 · 3房",
    "building": "",
-   "price": 488,
+   "price": 798,
    "rooms": 3,
-   "area": 19.04,
-   "url": "https://buy.yungching.com.tw/house/7623750"
+   "area": 34.89,
+   "url": "https://buy.yungching.com.tw/house/7625240"
   },
   {
-   "id": 7623740,
-   "name": "淡大金雞母NO2-A · 華廈 · 3房",
-   "building": "淡大金雞母NO2-A",
-   "price": 788,
-   "rooms": 3,
-   "area": 26.58,
-   "url": "https://buy.yungching.com.tw/house/7623740"
-  },
-  {
-   "id": 7623704,
-   "name": "淡大金雞母NO2-A · 華廈 · 3房",
-   "building": "淡大金雞母NO2-A",
-   "price": 788,
-   "rooms": 3,
-   "area": 26.58,
-   "url": "https://buy.yungching.com.tw/house/7623704"
-  },
-  {
-   "id": 7623698,
-   "name": "海洋都心NO.2 · 電梯大樓 · 2房",
-   "building": "海洋都心NO.2",
-   "price": 920,
-   "rooms": 2,
-   "area": 37.32,
-   "url": "https://buy.yungching.com.tw/house/7623698"
-  },
-  {
-   "id": 7622897,
-   "name": "萬企君品厚德區 · 華廈 · 3房",
-   "building": "萬企君品厚德區",
-   "price": 1998,
-   "rooms": 3,
-   "area": 51.71,
-   "url": "https://buy.yungching.com.tw/house/7622897"
-  },
-  {
-   "id": 7602099,
-   "name": "托斯卡尼 - 百合別館 · 華廈 · 3房",
-   "building": "托斯卡尼 - 百合別館",
-   "price": 1490,
-   "rooms": 3,
-   "area": 44.57,
-   "url": "https://buy.yungching.com.tw/house/7602099"
-  },
-  {
-   "id": 7525610,
-   "name": "飛鳳山莊 · 華廈 · 4房",
-   "building": "飛鳳山莊",
-   "price": 848,
-   "rooms": 4,
-   "area": 33.56,
-   "url": "https://buy.yungching.com.tw/house/7525610"
-  },
-  {
-   "id": 7474621,
-   "name": "幸福城 · 公寓 · 3房",
-   "building": "幸福城",
-   "price": 890,
-   "rooms": 3,
-   "area": 30.83,
-   "url": "https://buy.yungching.com.tw/house/7474621"
-  },
-  {
-   "id": 7443360,
-   "name": "興化店段前洲子小段 · 土地",
+   "id": 7625132,
+   "name": "新春街 · 華廈 · 3房",
    "building": "",
-   "price": 1655,
+   "price": 1233,
+   "rooms": 3,
+   "area": 41.89,
+   "url": "https://buy.yungching.com.tw/house/7625132"
+  },
+  {
+   "id": 7625126,
+   "name": "下圭柔山段 · 土地",
+   "building": "",
+   "price": 2198,
    "rooms": null,
    "area": null,
-   "url": "https://buy.yungching.com.tw/house/7443360"
+   "url": "https://buy.yungching.com.tw/house/7625126"
   },
   {
-   "id": 7393412,
-   "name": "豪斯登堡 · 電梯大樓 · 4房",
-   "building": "豪斯登堡",
-   "price": 2480,
-   "rooms": 4,
-   "area": 64.14,
-   "url": "https://buy.yungching.com.tw/house/7393412"
-  },
-  {
-   "id": 7381869,
-   "name": "豪斯登堡 · 電梯大樓 · 4房",
-   "building": "豪斯登堡",
-   "price": 2480,
-   "rooms": 4,
-   "area": 64.14,
-   "url": "https://buy.yungching.com.tw/house/7381869"
-  },
-  {
-   "id": 7252171,
-   "name": "海天境 · 電梯大樓",
-   "building": "海天境",
-   "price": 2300,
-   "rooms": null,
-   "area": 72.96,
-   "url": "https://buy.yungching.com.tw/house/7252171"
-  },
-  {
-   "id": 7228328,
-   "name": "新市168 · 電梯大樓 · 2房",
-   "building": "新市168",
-   "price": 1199,
+   "id": 7624106,
+   "name": "宏盛蒙德里安 · 電梯大樓 · 2房",
+   "building": "宏盛蒙德里安",
+   "price": 1456,
    "rooms": 2,
-   "area": 41.5,
-   "url": "https://buy.yungching.com.tw/house/7228328"
+   "area": 38.92,
+   "url": "https://buy.yungching.com.tw/house/7624106"
   },
   {
-   "id": 6755129,
-   "name": "淡水鳳凰 · 透天厝",
-   "building": "淡水鳳凰",
-   "price": 4688,
-   "rooms": null,
-   "area": 104.38,
-   "url": "https://buy.yungching.com.tw/house/6755129"
+   "id": 7619644,
+   "name": "宏英加州大樓 · 電梯大樓 · 2房",
+   "building": "宏英加州大樓",
+   "price": 880,
+   "rooms": 2,
+   "area": 29.39,
+   "url": "https://buy.yungching.com.tw/house/7619644"
   },
   {
-   "id": 6561677,
-   "name": "大忠街 · 公寓",
+   "id": 7583210,
+   "name": "鉅陞ONE · 電梯大樓 · 3房",
+   "building": "鉅陞ONE",
+   "price": 2700,
+   "rooms": 3,
+   "area": 55.65,
+   "url": "https://buy.yungching.com.tw/house/7583210"
+  },
+  {
+   "id": 7475125,
+   "name": "輕時代社區 · 電梯大樓 · 3房",
+   "building": "輕時代社區",
+   "price": 1698,
+   "rooms": 3,
+   "area": 48.77,
+   "url": "https://buy.yungching.com.tw/house/7475125"
+  },
+  {
+   "id": 7438714,
+   "name": "新浦東 · 電梯大樓 · 3房",
+   "building": "新浦東",
+   "price": 1498,
+   "rooms": 3,
+   "area": 45.21,
+   "url": "https://buy.yungching.com.tw/house/7438714"
+  },
+  {
+   "id": 7382114,
+   "name": "豪斯登堡 · 電梯大樓 · 3房",
+   "building": "豪斯登堡",
+   "price": 2480,
+   "rooms": 3,
+   "area": 64.14,
+   "url": "https://buy.yungching.com.tw/house/7382114"
+  },
+  {
+   "id": 7134047,
+   "name": "中正東路二段 · 電梯大樓 · 4房",
    "building": "",
-   "price": 1198,
-   "rooms": null,
-   "area": 34.07,
-   "url": "https://buy.yungching.com.tw/house/6561677"
+   "price": 2280,
+   "rooms": 4,
+   "area": 57.54,
+   "url": "https://buy.yungching.com.tw/house/7134047"
+  },
+  {
+   "id": 6845239,
+   "name": "水公園 · 電梯大樓 · 3房",
+   "building": "水公園",
+   "price": 1850,
+   "rooms": 3,
+   "area": 46.42,
+   "url": "https://buy.yungching.com.tw/house/6845239"
+  },
+  {
+   "id": 6575373,
+   "name": "鄧公路 · 公寓 · 3房",
+   "building": "",
+   "price": 680,
+   "rooms": 3,
+   "area": 33.07,
+   "url": "https://buy.yungching.com.tw/house/6575373"
   }
  ],
  "priceDrops": [
   {
-   "id": 7455786,
-   "name": "觀海高爾夫山莊 · 電梯大樓 · 4房",
-   "building": "觀海高爾夫山莊",
-   "price": 1998,
+   "id": 5707776,
+   "name": "公司田段 · 土地",
+   "building": "",
+   "price": 14800,
+   "rooms": null,
+   "area": 0,
+   "url": "https://buy.yungching.com.tw/house/5707776",
+   "oldPrice": 16800,
+   "newPrice": 14800
+  },
+  {
+   "id": 7508557,
+   "name": "元利水紀元 · 電梯大樓 · 4房",
+   "building": "元利水紀元",
+   "price": 3588,
    "rooms": 4,
-   "area": 119.43,
-   "url": "https://buy.yungching.com.tw/house/7455786",
-   "oldPrice": 2388,
+   "area": 62.17,
+   "url": "https://buy.yungching.com.tw/house/7508557",
+   "oldPrice": 3788,
+   "newPrice": 3588
+  },
+  {
+   "id": 7522169,
+   "name": "元利水紀元 · 住宅大樓 · 4房",
+   "building": "元利水紀元",
+   "price": 3588,
+   "rooms": 4,
+   "area": 62.17,
+   "url": "https://buy.yungching.com.tw/house/7522169",
+   "oldPrice": 3788,
+   "newPrice": 3588
+  },
+  {
+   "id": 7607840,
+   "name": "摩天31 · 電梯大樓 · 2房",
+   "building": "摩天31",
+   "price": 1998,
+   "rooms": 2,
+   "area": 65.04,
+   "url": "https://buy.yungching.com.tw/house/7607840",
+   "oldPrice": 2100,
    "newPrice": 1998
   },
   {
-   "id": 6924523,
-   "name": "宏普樂高/宏普有逸天 · 電梯大樓",
-   "building": "宏普樂高/宏普有逸天",
-   "price": 1298,
-   "rooms": null,
-   "area": 28.71,
-   "url": "https://buy.yungching.com.tw/house/6924523",
-   "oldPrice": 1536,
-   "newPrice": 1298
+   "id": 7572944,
+   "name": "台北山水 · 華廈 · 2房",
+   "building": "台北山水",
+   "price": 1099,
+   "rooms": 2,
+   "area": 29.07,
+   "url": "https://buy.yungching.com.tw/house/7572944",
+   "oldPrice": 1180,
+   "newPrice": 1099
   },
   {
-   "id": 7436059,
-   "name": "台北灣NO1星海灣 · 透天厝 · 4房",
-   "building": "台北灣NO1星海灣",
-   "price": 2550,
-   "rooms": 4,
-   "area": 86.13,
-   "url": "https://buy.yungching.com.tw/house/7436059",
-   "oldPrice": 2750,
-   "newPrice": 2550
+   "id": 7579319,
+   "name": "台北山水 · 華廈 · 2房",
+   "building": "台北山水",
+   "price": 1099,
+   "rooms": 2,
+   "area": 29.07,
+   "url": "https://buy.yungching.com.tw/house/7579319",
+   "oldPrice": 1180,
+   "newPrice": 1099
   },
   {
-   "id": 7533492,
-   "name": "南加州 · 電梯大樓",
-   "building": "南加州",
-   "price": 1298,
-   "rooms": null,
-   "area": 29.722,
-   "url": "https://buy.yungching.com.tw/house/7533492",
-   "oldPrice": 1398,
-   "newPrice": 1298
+   "id": 7576008,
+   "name": "台北山水 · 華廈 · 2房",
+   "building": "台北山水",
+   "price": 1099,
+   "rooms": 2,
+   "area": 29.07,
+   "url": "https://buy.yungching.com.tw/house/7576008",
+   "oldPrice": 1180,
+   "newPrice": 1099
   },
   {
-   "id": 7545473,
-   "name": "新春街 · 華廈 · 3房",
+   "id": 7475824,
+   "name": "宏盛水悅 · 電梯大樓 · 2房",
+   "building": "宏盛水悅",
+   "price": 1198,
+   "rooms": 2,
+   "area": 34.92,
+   "url": "https://buy.yungching.com.tw/house/7475824",
+   "oldPrice": 1258,
+   "newPrice": 1198
+  },
+  {
+   "id": 7544354,
+   "name": "宏盛蒙德里安 · 電梯大樓 · 3房",
+   "building": "宏盛蒙德里安",
+   "price": 1848,
+   "rooms": 3,
+   "area": 52.28,
+   "url": "https://buy.yungching.com.tw/house/7544354",
+   "oldPrice": 1888,
+   "newPrice": 1848
+  },
+  {
+   "id": 7532160,
+   "name": "新市三路一段 · 電梯大樓 · 3房",
    "building": "",
-   "price": 998,
+   "price": 1288,
    "rooms": 3,
-   "area": 41.89,
-   "url": "https://buy.yungching.com.tw/house/7545473",
-   "oldPrice": 1098,
-   "newPrice": 998
+   "area": 44.05,
+   "url": "https://buy.yungching.com.tw/house/7532160",
+   "oldPrice": 1320,
+   "newPrice": 1288
   },
   {
-   "id": 7473167,
-   "name": "學府觀景 · 華廈 · 4房",
-   "building": "學府觀景",
-   "price": 1598,
-   "rooms": 4,
-   "area": 49.04,
-   "url": "https://buy.yungching.com.tw/house/7473167",
-   "oldPrice": 1650,
-   "newPrice": 1598
-  },
-  {
-   "id": 7373862,
-   "name": "國家新都 · 電梯大樓 · 3房",
-   "building": "國家新都",
-   "price": 938,
-   "rooms": 3,
-   "area": 53.85,
-   "url": "https://buy.yungching.com.tw/house/7373862",
-   "oldPrice": 988,
-   "newPrice": 938
-  },
-  {
-   "id": 6864233,
+   "id": 7019765,
    "name": "海洋都心一期 · 電梯大樓 · 3房",
    "building": "海洋都心一期",
    "price": 1220,
    "rooms": 3,
    "area": 45.33,
-   "url": "https://buy.yungching.com.tw/house/6864233",
+   "url": "https://buy.yungching.com.tw/house/7019765",
    "oldPrice": 1250,
    "newPrice": 1220
   },
   {
-   "id": 7552509,
-   "name": "摩納哥 · 電梯大樓 · 2房",
-   "building": "摩納哥",
-   "price": 1550,
+   "id": 7587789,
+   "name": "新民街 · 公寓 · 6房",
+   "building": "",
+   "price": 668,
+   "rooms": 6,
+   "area": 38.56,
+   "url": "https://buy.yungching.com.tw/house/7587789",
+   "oldPrice": 698,
+   "newPrice": 668
+  },
+  {
+   "id": 7571122,
+   "name": "海洋都心一期 · 電梯大樓 · 2房",
+   "building": "海洋都心一期",
+   "price": 880,
    "rooms": 2,
-   "area": 43.46,
-   "url": "https://buy.yungching.com.tw/house/7552509",
-   "oldPrice": 1570,
-   "newPrice": 1550
+   "area": 36.15,
+   "url": "https://buy.yungching.com.tw/house/7571122",
+   "oldPrice": 898,
+   "newPrice": 880
   }
  ],
  "priceRaises": [
   {
-   "id": 7584522,
-   "name": "台北灣NO1星海灣 · 電梯大樓 · 3房",
-   "building": "台北灣NO1星海灣",
-   "price": 2500,
-   "rooms": 3,
-   "area": 95.26,
-   "url": "https://buy.yungching.com.tw/house/7584522",
-   "oldPrice": 2498,
-   "newPrice": 2500
+   "id": 7143363,
+   "name": "聖塔露琪亞夢幻區 · 電梯大樓 · 4房",
+   "building": "聖塔露琪亞夢幻區",
+   "price": 1450,
+   "rooms": 4,
+   "area": 38.89,
+   "url": "https://buy.yungching.com.tw/house/7143363",
+   "oldPrice": 1398,
+   "newPrice": 1450
+  },
+  {
+   "id": 7586798,
+   "name": "海天溫泉社區 · 華廈 · 2房",
+   "building": "海天溫泉社區",
+   "price": 1118,
+   "rooms": 2,
+   "area": 24.76,
+   "url": "https://buy.yungching.com.tw/house/7586798",
+   "oldPrice": 1088,
+   "newPrice": 1118
+  },
+  {
+   "id": 7601807,
+   "name": "新民街 · 公寓 · 6房",
+   "building": "",
+   "price": 668,
+   "rooms": 6,
+   "area": 30.94,
+   "url": "https://buy.yungching.com.tw/house/7601807",
+   "oldPrice": 598,
+   "newPrice": 668
+  },
+  {
+   "id": 7613583,
+   "name": "輕時代社區 · 電梯大樓 · 2房",
+   "building": "輕時代社區",
+   "price": 1468,
+   "rooms": 2,
+   "area": 39.69,
+   "url": "https://buy.yungching.com.tw/house/7613583",
+   "oldPrice": 1388,
+   "newPrice": 1468
   }
  ]
 }
