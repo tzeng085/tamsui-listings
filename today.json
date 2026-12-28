@@ -1,121 +1,190 @@
 {
- "date": "2026-12-27",
- "updatedAt": "2026-12-27",
- "count": 4484,
- "addedCount": 7,
- "priceDropCount": 4,
- "priceRaiseCount": 0,
- "removedCount": 7,
+ "date": "2026-12-28",
+ "updatedAt": "2026-12-28",
+ "count": 4482,
+ "addedCount": 6,
+ "priceDropCount": 10,
+ "priceRaiseCount": 1,
+ "removedCount": 8,
  "added": [
   {
-   "id": 7653772,
-   "name": "涵月 · 電梯大樓 · 3房",
-   "building": "涵月",
-   "price": 1598,
+   "id": 7654262,
+   "name": "潤泰綠邑 · 電梯大樓 · 3房",
+   "building": "潤泰綠邑",
+   "price": 1398,
    "rooms": 3,
-   "area": 54.64,
-   "url": "https://buy.yungching.com.tw/house/7653772"
+   "area": 49.36,
+   "url": "https://buy.yungching.com.tw/house/7654262"
   },
   {
-   "id": 7653718,
-   "name": "水源街二段 · 公寓 · 5房",
+   "id": 7654078,
+   "name": "鉅陞ONE · 電梯大樓 · 2房",
+   "building": "鉅陞ONE",
+   "price": 1188,
+   "rooms": 2,
+   "area": 27.46,
+   "url": "https://buy.yungching.com.tw/house/7654078"
+  },
+  {
+   "id": 7654023,
+   "name": "北新路 · 公寓 · 2房",
    "building": "",
-   "price": 638,
-   "rooms": 5,
-   "area": 31.22,
-   "url": "https://buy.yungching.com.tw/house/7653718"
-  },
-  {
-   "id": 7653702,
-   "name": "日若山莊 · 電梯大樓 · 2房",
-   "building": "日若山莊",
    "price": 598,
    "rooms": 2,
-   "area": 41.5,
-   "url": "https://buy.yungching.com.tw/house/7653702"
+   "area": 18.8,
+   "url": "https://buy.yungching.com.tw/house/7654023"
   },
   {
-   "id": 7653696,
-   "name": "日若山莊 · 華廈 · 3房",
-   "building": "日若山莊",
-   "price": 638,
-   "rooms": 3,
-   "area": 35.62,
-   "url": "https://buy.yungching.com.tw/house/7653696"
-  },
-  {
-   "id": 7653668,
-   "name": "新市三路二段 · 電梯大樓",
+   "id": 7654004,
+   "name": "北新路 · 公寓 · 3房",
    "building": "",
-   "price": 898,
-   "rooms": null,
-   "area": 32.69,
-   "url": "https://buy.yungching.com.tw/house/7653668"
+   "price": 838,
+   "rooms": 3,
+   "area": 26.85,
+   "url": "https://buy.yungching.com.tw/house/7654004"
   },
   {
-   "id": 7617321,
-   "name": "台北灣NO1星海灣 · 電梯大樓 · 3房",
+   "id": 7653848,
+   "name": "台北灣NO1星海灣 · 電梯大樓 · 2房",
    "building": "台北灣NO1星海灣",
-   "price": 1820,
-   "rooms": 3,
-   "area": 55.08,
-   "url": "https://buy.yungching.com.tw/house/7617321"
+   "price": 1488,
+   "rooms": 2,
+   "area": 35.14,
+   "url": "https://buy.yungching.com.tw/house/7653848"
   },
   {
-   "id": 7527127,
-   "name": "鴻灃青 · 電梯大樓 · 3房",
-   "building": "鴻灃青",
-   "price": 1598,
+   "id": 7653802,
+   "name": "北新路 · 住宅大樓 · 3房",
+   "building": "",
+   "price": 990,
    "rooms": 3,
-   "area": 47.77,
-   "url": "https://buy.yungching.com.tw/house/7527127"
+   "area": 33.18,
+   "url": "https://buy.yungching.com.tw/house/7653802"
   }
  ],
  "priceDrops": [
   {
-   "id": 7542271,
-   "name": "公明街 · 公寓 · 3房",
+   "id": 7289598,
+   "name": "淡水區 · 土地",
    "building": "",
-   "price": 998,
-   "rooms": 3,
-   "area": 29.18,
-   "url": "https://buy.yungching.com.tw/house/7542271",
-   "oldPrice": 1200,
-   "newPrice": 998
-  },
-  {
-   "id": 7592200,
-   "name": "水源街二段 · 公寓",
-   "building": "",
-   "price": 1980,
+   "price": 1850,
    "rooms": null,
-   "area": 33.62,
-   "url": "https://buy.yungching.com.tw/house/7592200",
-   "oldPrice": 2180,
-   "newPrice": 1980
+   "area": 0,
+   "url": "https://buy.yungching.com.tw/house/7289598",
+   "oldPrice": 6600,
+   "newPrice": 1850
   },
   {
-   "id": 7481620,
-   "name": "琴朗 · 電梯大樓 · 3房",
-   "building": "琴朗",
-   "price": 2158,
-   "rooms": 3,
-   "area": 53.6,
-   "url": "https://buy.yungching.com.tw/house/7481620",
-   "oldPrice": 2250,
-   "newPrice": 2158
-  },
-  {
-   "id": 6750525,
-   "name": "學府路 · 公寓 · 7房",
+   "id": 6439633,
+   "name": "屯山段 · 土地",
    "building": "",
-   "price": 900,
-   "rooms": 7,
-   "area": 44.78,
-   "url": "https://buy.yungching.com.tw/house/6750525",
-   "oldPrice": 980,
-   "newPrice": 900
+   "price": 8300,
+   "rooms": null,
+   "area": null,
+   "url": "https://buy.yungching.com.tw/house/6439633",
+   "oldPrice": 9500,
+   "newPrice": 8300
+  },
+  {
+   "id": 6671585,
+   "name": "淡水區 · 土地",
+   "building": "",
+   "price": 4330,
+   "rooms": null,
+   "area": 0,
+   "url": "https://buy.yungching.com.tw/house/6671585",
+   "oldPrice": 5200,
+   "newPrice": 4330
+  },
+  {
+   "id": 7501483,
+   "name": "台北雪梨 · 電梯大樓 · 2房",
+   "building": "台北雪梨",
+   "price": 1058,
+   "rooms": 2,
+   "area": 31.256,
+   "url": "https://buy.yungching.com.tw/house/7501483",
+   "oldPrice": 1188,
+   "newPrice": 1058
+  },
+  {
+   "id": 6198487,
+   "name": "英專路 · 公寓",
+   "building": "",
+   "price": 2200,
+   "rooms": null,
+   "area": 18.71,
+   "url": "https://buy.yungching.com.tw/house/6198487",
+   "oldPrice": 2300,
+   "newPrice": 2200
+  },
+  {
+   "id": 7409194,
+   "name": "海洋都心一期 · 電梯大樓 · 3房",
+   "building": "海洋都心一期",
+   "price": 1220,
+   "rooms": 3,
+   "area": 45.33,
+   "url": "https://buy.yungching.com.tw/house/7409194",
+   "oldPrice": 1298,
+   "newPrice": 1220
+  },
+  {
+   "id": 7616810,
+   "name": "海洋都心NO.2 · 電梯大樓 · 2房",
+   "building": "海洋都心NO.2",
+   "price": 896,
+   "rooms": 2,
+   "area": 39.07,
+   "url": "https://buy.yungching.com.tw/house/7616810",
+   "oldPrice": 958,
+   "newPrice": 896
+  },
+  {
+   "id": 7288927,
+   "name": "中正路一段 · 公寓 · 3房",
+   "building": "",
+   "price": 595,
+   "rooms": 3,
+   "area": 27,
+   "url": "https://buy.yungching.com.tw/house/7288927",
+   "oldPrice": 630,
+   "newPrice": 595
+  },
+  {
+   "id": 7612943,
+   "name": "海洋都心一期 · 電梯大樓 · 2房",
+   "building": "海洋都心一期",
+   "price": 928,
+   "rooms": 2,
+   "area": 37.72,
+   "url": "https://buy.yungching.com.tw/house/7612943",
+   "oldPrice": 950,
+   "newPrice": 928
+  },
+  {
+   "id": 5579561,
+   "name": "新民街 · 公寓 · 6房",
+   "building": "",
+   "price": 588,
+   "rooms": 6,
+   "area": 32.26,
+   "url": "https://buy.yungching.com.tw/house/5579561",
+   "oldPrice": 598,
+   "newPrice": 588
   }
  ],
- "priceRaises": []
+ "priceRaises": [
+  {
+   "id": 7613821,
+   "name": "名軒海樂地 · 電梯大樓 · 1房",
+   "building": "名軒海樂地",
+   "price": 1088,
+   "rooms": 1,
+   "area": 34.58,
+   "url": "https://buy.yungching.com.tw/house/7613821",
+   "oldPrice": 1028,
+   "newPrice": 1088
+  }
+ ]
 }
